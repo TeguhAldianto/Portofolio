@@ -1,4 +1,4 @@
-<section id="projects" class="py-16 md:py-20 bg-zinc-100/50 dark:bg-zinc-900/10 relative">
+<section id="projects" class="py-12 md:py-16 bg-zinc-100/50 dark:bg-zinc-900/10 relative">
     <div class="site-container">
         <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12" data-aos="fade-up">
             <div>
@@ -18,7 +18,7 @@
             <div class="group glass-card overflow-hidden glass-card-hover" data-aos="fade-up" data-aos-delay="100">
                 <div class="h-56 bg-zinc-100 dark:bg-zinc-800 overflow-hidden relative">
                     <img src="{{ asset('assets/images/batitune.png') }}" alt="BATITUNE"
-                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" onerror="this.onerror=null;this.style.display='none'" />
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" />
                     <div class="absolute inset-0 bg-linear-to-t from-primary/80 via-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
                         <span class="text-white text-sm font-medium tracking-wide">View Project →</span>
                     </div>
@@ -36,7 +36,7 @@
             <div class="group glass-card overflow-hidden glass-card-hover" data-aos="fade-up" data-aos-delay="200">
                 <div class="h-56 bg-zinc-100 dark:bg-zinc-800 overflow-hidden relative p-4 flex items-center justify-center">
                     <img src="{{ asset('assets/images/nvbite-mockup.png') }}" alt="NVBite"
-                         class="h-full w-auto object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" onerror="this.onerror=null;this.style.display='none'" />
+                         class="h-full w-auto object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" />
                     <div class="absolute inset-0 bg-linear-to-t from-accent/80 via-accent/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
                         <span class="text-white text-sm font-medium tracking-wide">View Project →</span>
                     </div>
@@ -54,7 +54,7 @@
             <div class="group glass-card overflow-hidden glass-card-hover" data-aos="fade-up" data-aos-delay="300">
                 <div class="h-56 bg-zinc-100 dark:bg-zinc-800 overflow-hidden relative flex items-center justify-center p-8">
                     <img src="{{ asset('assets/images/logoedii.png') }}" alt="ERP Cash Management"
-                         class="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" onerror="this.onerror=null;this.style.display='none'" />
+                         class="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" />
                     <div class="absolute inset-0 bg-linear-to-t from-primary/80 via-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
                         <span class="text-white text-sm font-medium tracking-wide">View Project →</span>
                     </div>
@@ -72,7 +72,7 @@
             <div class="group glass-card overflow-hidden glass-card-hover" data-aos="fade-up" data-aos-delay="400">
                 <div class="h-56 bg-zinc-100 dark:bg-zinc-800 overflow-hidden relative">
                     <img src="{{ asset('assets/images/kos-mahasiswi.jpg') }}" alt="KOS Mahasiswi"
-                         class="w-full h-full object-contain p-8 group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" onerror="this.onerror=null;this.style.display='none'" />
+                         class="w-full h-full object-contain p-8 group-hover:scale-110 transition-transform duration-700 ease-out" loading="lazy" />
                     <div class="absolute inset-0 bg-linear-to-t from-primary/80 via-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
                         <span class="text-white text-sm font-medium tracking-wide">View Project →</span>
                     </div>

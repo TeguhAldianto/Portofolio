@@ -3,8 +3,7 @@
         <div class="flex items-center gap-3">
             <div class="w-9 h-9 rounded-full overflow-hidden ring-2 ring-primary/20">
                 <img src="{{ asset('assets/images/profile.jpg') }}" alt="Teguh Aldianto"
-                     class="w-full h-full object-cover"
-                     onerror="this.onerror=null;this.src='{{ asset('assets/images/profile.jpg') }}'" />
+                     class="w-full h-full object-cover" />
             </div>
             <div>
                 <span class="font-medium text-sm text-zinc-900 dark:text-white">Teguh Aldianto</span>

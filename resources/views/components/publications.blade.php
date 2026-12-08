@@ -1,4 +1,4 @@
-<section id="publications" class="py-16 md:py-20 relative">
+<section id="publications" class="py-12 md:py-16 relative">
     <div class="site-container max-w-4xl">
         <h2 class="text-3xl md:text-4xl font-extrabold mb-4" data-aos="fade-up">
             <span class="gradient-text">Publications.</span>

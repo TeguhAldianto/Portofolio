@@ -40,13 +40,22 @@ document.addEventListener('DOMContentLoaded', () => {
         menuBtn.addEventListener('click', () => {
             const expanded = mobileNav.classList.toggle('hidden');
             menuBtn.classList.toggle('text-primary');
-            menuBtn.setAttribute('aria-expanded', !expanded);
+            const nextExpanded = !expanded;
+            menuBtn.setAttribute('aria-expanded', nextExpanded);
+            if (nextExpanded) {
+                const firstLink = mobileNav.querySelector('a');
+                firstLink?.focus();
+            } else {
+                menuBtn.focus();
+            }
         });
 
         mobileNav.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
                 mobileNav.classList.add('hidden');
                 menuBtn.classList.remove('text-primary');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.focus();
             });
         });
     }

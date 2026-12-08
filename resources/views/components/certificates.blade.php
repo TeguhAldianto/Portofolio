@@ -1,4 +1,4 @@
-<section id="certificates" class="py-16 md:py-20 relative">
+<section id="certificates" class="py-12 md:py-16 relative">
     <div class="site-container">
         <h2 class="text-3xl md:text-4xl font-extrabold mb-4" data-aos="fade-up">
             <span class="gradient-text">Certificates.</span>

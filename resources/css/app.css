@@ -211,12 +211,12 @@
     animation: fade-in 0.4s ease-out;
 }
 
-main > section:first-of-type {
+main > section:first-of-type:not(#hero) {
     padding-top: 4rem;
 }
 
 @media (min-width: 64rem) {
-    main > section:first-of-type {
+    main > section:first-of-type:not(#hero) {
         padding-top: 2rem;
     }
 }

@@ -1,4 +1,4 @@
-<section id="skills" class="py-16 md:py-20 relative">
+<section id="skills" class="py-12 md:py-16 relative">
     <div class="site-container">
         <h2 class="text-3xl md:text-4xl font-extrabold mb-4 text-center" data-aos="fade-up">
             <span class="gradient-text">Tech Stack.</span>
@@ -8,9 +8,9 @@
         </p>
 
         <div class="grid md:grid-cols-3 gap-6">
-            <div class="glass-card p-8" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card p-8 flex flex-col" data-aos="fade-up" data-aos-delay="100">
                 <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-6 pb-4 border-b border-zinc-100 dark:border-white/5">Backend & Database</h3>
-                <ul class="space-y-5">
+                <ul class="flex-1 flex flex-col justify-between gap-4">
                     <li class="skill-item" data-aos="fade-up" data-aos-delay="150">
                         <div class="flex items-center justify-between mb-1.5">
                             <span class="font-medium text-sm">Laravel / PHP</span>
@@ -50,9 +50,9 @@
                 </ul>
             </div>
 
-            <div class="glass-card p-8" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card p-8 flex flex-col" data-aos="fade-up" data-aos-delay="200">
                 <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-6 pb-4 border-b border-zinc-100 dark:border-white/5">Frontend & Mobile</h3>
-                <ul class="space-y-5">
+                <ul class="flex-1 flex flex-col justify-between gap-4">
                     <li class="skill-item" data-aos="fade-up" data-aos-delay="250">
                         <div class="flex items-center justify-between mb-1.5">
                             <span class="font-medium text-sm">Tailwind CSS</span>
@@ -101,9 +101,9 @@
                 </ul>
             </div>
 
-            <div class="glass-card p-8" data-aos="fade-up" data-aos-delay="300">
+            <div class="glass-card p-8 flex flex-col" data-aos="fade-up" data-aos-delay="300">
                 <h3 class="text-lg font-bold text-zinc-900 dark:text-white mb-6 pb-4 border-b border-zinc-100 dark:border-white/5">Tools & Practices</h3>
-                <ul class="space-y-5">
+                <ul class="flex-1 flex flex-col justify-between gap-4">
                     <li class="skill-item" data-aos="fade-up" data-aos-delay="350">
                         <div class="flex items-center justify-between mb-1.5">
                             <span class="font-medium text-sm">Git / GitHub</span>
