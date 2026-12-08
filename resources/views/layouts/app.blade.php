@@ -29,6 +29,10 @@
 
 <body class="relative min-h-screen flex flex-col selection:bg-primary/20 selection:text-primary">
 
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-primary focus:text-white focus:text-sm focus:font-medium">
+        Skip to content
+    </a>
+
     <div class="fixed inset-0 -z-10 bg-grid-pattern pointer-events-none"></div>
     <div class="fixed top-0 inset-x-0 h-96 bg-linear-to-b from-white via-white/80 to-transparent dark:from-zinc-950 dark:via-zinc-950/80 dark:to-transparent -z-10 pointer-events-none"></div>
     <div class="fixed inset-x-0 top-1/3 h-96 bg-[radial-gradient(ellipse_at_center,rgba(16,185,129,0.08)_0%,transparent_70%)] dark:bg-[radial-gradient(ellipse_at_center,rgba(16,185,129,0.05)_0%,transparent_70%)] -z-10 pointer-events-none"></div>

@@ -7,7 +7,7 @@
                 </h2>
                 <p class="text-zinc-500 dark:text-zinc-400">Projects I've built and contributed to.</p>
             </div>
-            <a href="https://github.com/teguhaldianto" target="_blank"
+            <a href="https://github.com/teguhaldianto" target="_blank" rel="noopener noreferrer"
                class="hidden md:inline-flex text-sm font-medium text-primary hover:text-primary-hover transition-colors items-center gap-1 mt-4 md:mt-0">
                 View GitHub
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>

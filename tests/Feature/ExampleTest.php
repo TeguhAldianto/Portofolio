@@ -10,10 +10,12 @@ class ExampleTest extends TestCase
     /**
      * A basic test example.
      */
-    public function test_the_application_returns_a_successful_response(): void
+    public function test_all_portfolio_pages_return_successful_response(): void
     {
-        $response = $this->get('/');
+        $routes = ['/', '/about', '/experience', '/skills', '/projects', '/certificates', '/publications', '/contact'];
 
-        $response->assertStatus(200);
+        foreach ($routes as $route) {
+            $this->get($route)->assertStatus(200);
+        }
     }
 }

@@ -24,7 +24,7 @@ Portofolio statis (Laravel 12 + Tailwind v4 + Vite, deploy Vercel serverless). T
 - **Tema**: Tailwind v4 — tidak ada `tailwind.config.js`. Theme di `resources/css/app.css` blok `@theme` (`--color-primary`, `--color-accent`, dll). Dark mode via class `dark` di `<html>`, toggle di `app.js` (localStorage).
 - **JS**: `resources/js/app.js` — AOS, theme toggle, mobile nav, navbar scroll, counter (IntersectionObserver), skill bar, parallax hero, magnetic button, text reveal, bg-grid mouse move.
 - **Build**: Vite via `@tailwindcss/vite` — tanpa PostCSS config. Minify esbuild.
-- **Asset publik**: `public/assets/` (manual, commit). `public/build/` dibangun dari `resources/css/app.css` + `resources/js/app.js` (Vite), tidak di-commit (gitignored). `public/hot` dan `public/storage` gitignored.
+- **Asset publik**: `public/assets/` (manual, commit) dan `public/build/` (generated dari Vite, **harus di-commit** untuk deploy static Vercel karena `vercel.json` tidak menjalankan `vite build`). `public/hot` dan `public/storage` gitignored.
 
 ## Deploy Vercel
 

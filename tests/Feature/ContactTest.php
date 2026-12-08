@@ -2,11 +2,19 @@
 
 namespace Tests\Feature;
 
+use App\Actions\SendContactMessage;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\RateLimiter;
 use Tests\TestCase;
 
 class ContactTest extends TestCase
 {
+    protected function setUp(): void
+    {
+        parent::setUp();
+        RateLimiter::clear('contact_127.0.0.1');
+    }
+
     private function payload(array $override = []): array
     {
         return array_merge([
@@ -44,5 +52,25 @@ class ContactTest extends TestCase
 
         $response->assertSessionHasErrors('email');
         Mail::assertNothingSent();
+    }
+
+    public function test_rate_limiter_blocks_repeated_submissions(): void
+    {
+        Mail::fake();
+
+        $this->post('/contact', $this->payload())->assertSessionHas('success');
+        $this->post('/contact', $this->payload())->assertSessionHas('error');
+    }
+
+    public function test_mail_failure_returns_error_message(): void
+    {
+        $this->mock(SendContactMessage::class)
+            ->shouldReceive('handle')
+            ->once()
+            ->andThrow(new \RuntimeException('SMTP down'));
+
+        $response = $this->post('/contact', $this->payload());
+
+        $response->assertSessionHas('error');
     }
 }
